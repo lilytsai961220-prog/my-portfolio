@@ -218,3 +218,8 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+/* 版本 A：技能進度條 */
+.skill-item { margin-bottom: 1rem; }
+.skill-info { display: flex; justify-content: space-between; font-weight: 500; margin-bottom: 0.3rem; }
+.bar-bg { background: #e5e7eb; height: 10px; border-radius: 5px; overflow: hidden; }
+.bar-fill { background: #2563eb; height: 100%; border-radius: 5px; }
