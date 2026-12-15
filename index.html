@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>個人簡歷網站 | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 導覽列 -->
+  <nav class="navbar">
+    <div class="nav-brand">My Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#about">關於我</a></li>
+      <li><a href="#skills">技能</a></li>
+      <li><a href="#experience">經歷</a></li>
+      <li><a href="#projects">作品集</a></li>
+    </ul>
+  </nav>
+
+  <!-- 1. 個人資訊區塊 -->
+  <header id="about" class="hero">
+    <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Felix" alt="個人頭像" class="avatar">
+    <h1>蔡雨婕</h1>
+    <p class="subtitle">輔仁大學 醫學資訊與創新應用學士學位學程</p>
+    <p class="bio">對醫療資訊科技、程式開發與數據分析充滿熱情，喜歡將跨領域知識轉化為實際解決方案。</p>
+    <div class="contact-links">
+      <a href="mailto:lilytsai961220@gmail.com" class="btn">Email 聯絡我</a>
+      <a href="https://github.com/lilytsai961220-prog" target="_blank" class="btn btn-outline">GitHub</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 2. 技能展示區（待後續 A/B 測試分支填入） -->
+    <section id="skills" class="section">
+      <h2>專業技能</h2>
+      <p>技能區塊建置中...</p>
+    </section>
+
+    <!-- 3. 工作／經歷時間軸 -->
+    <section id="experience" class="section">
+      <h2>經歷時間軸</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="time">2026 - 至今（大一）</span>
+          <h3>輔仁大學 醫學資訊與創新應用學士學位學程</h3>
+          <p>修習物件導向程式設計（Java）、Python 資料分析與醫學資訊概論；參與青年查證挑戰賽與近代工程技術討論會。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="time">2023 - 2026（高中）</span>
+          <h3>松山高中 韓舞社公關長與活動長 / 女子籃球隊</h3>
+          <p>統籌社團大型成發活動企劃、跨校公關聯繫，並於校隊訓練中培養高度抗壓性與團隊默契。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="time">2020 - 2023（國中）</span>
+          <h3>校內專題探究與田徑隊訓練</h3>
+          <p>參與校內科學專題競賽並擔任田徑隊員，建立自主時間管理與問題解決的基礎能力。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 專案作品集展示 -->
+    <section id="projects" class="section">
+      <h2>專案作品集</h2>
+      <div class="project-grid">
+        <div class="card">
+          <h3>網頁計算機功能擴充</h3>
+          <p class="role">角色分工：前端開發與 Git 版控</p>
+          <p>使用 HTML/CSS/JS 實作百分比運算功能，並透過 Git 分支與 Pull Request 流程完成程式碼審查與合併。</p>
+          <a href="https://github.com/lilytsai961220-prog" target="_blank" class="card-link">查看專案 &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Python 統計與缺值填補分析</h3>
+          <p class="role">角色分工：資料清洗與統計分析</p>
+          <p>運用 Python 與 Anaconda 環境處理 CSV 數據集，執行資料缺值填補演算法並產出統計圖表報告。</p>
+          <a href="https://github.com/lilytsai961220-prog" target="_blank" class="card-link">查看專案 &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Java 物件導向管理系統</h3>
+          <p class="role">角色分工：程式架構設計</p>
+          <p>運用 Java 類別封裝、陣列與邏輯判斷，開發資料統計與裝備管理（Armory）主控台應用程式。</p>
+          <a href="https://github.com/lilytsai961220-prog" target="_blank" class="card-link">查看專案 &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 蔡雨婕. Built with HTML, CSS & GitHub Pages.</p>
+  </footer>
+</body>
+</html>
